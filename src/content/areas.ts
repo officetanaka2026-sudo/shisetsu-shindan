@@ -7,7 +7,7 @@ import type { Faq } from "./types";
  * 飛行時に確認が必要な制限、よくある相談を書き分ける。事実として確認できない実績・件数は書かない。
  */
 export type AreaContent = {
-  slug: "tokyo" | "kanagawa" | "saitama" | "chiba" | "gunma" | "tochigi";
+  slug: "tokyo" | "kanagawa" | "saitama" | "chiba" | "gunma" | "tochigi" | "ibaraki";
   /** 都県名（例: 東京都） */
   name: string;
   /** 短い名称（例: 東京） */
@@ -320,8 +320,56 @@ const tochigi: AreaContent = {
   ],
 };
 
-export const areas: Record<AreaContent["slug"], AreaContent> = { tokyo, kanagawa, saitama, chiba, gunma, tochigi };
-export const areaList: AreaContent[] = [tokyo, kanagawa, saitama, chiba, gunma, tochigi];
+const ibaraki: AreaContent = {
+  slug: "ibaraki",
+  name: "茨城県",
+  short: "茨城",
+  title: "茨城県のドローン点検｜太陽光発電所・工場の屋根・外壁調査｜施設診断技研",
+  metaDescription:
+    "水戸・つくば・土浦・日立・ひたちなか・鹿嶋など茨城県内の太陽光発電所の赤外線点検、工業団地・臨海部の工場・倉庫の屋根点検、ビル・マンションの赤外線外壁調査をドローンで支援。台風・強風のあとの被害確認にも対応。見積無料。",
+  h1: "茨城県のドローン点検・太陽光点検",
+  lead:
+    "郊外の太陽光発電所、工業団地や臨海部の工場・倉庫、市街地のビルやマンションなど、茨城県内の施設をドローンで点検します。広い発電所や屋根を短時間で撮影し、異常の候補を位置付きで整理してお渡しします。",
+  needsTitle: "茨城県で多いご相談",
+  needs: [
+    "県内の平地や丘陵に野立ての太陽光発電所があり、パネルの温度異常（ホットスポット候補）や汚れ・破損をまとめて確認したいというご相談があります。",
+    "内陸の工業団地や臨海部にある工場・倉庫で、広い屋根や外壁の状態を、操業を止めずに確認したいというご相談があります。",
+    "台風や強風のあとに、屋根材や太陽光パネルの破損がないかを確認したいというご相談があります。",
+    "水戸市・つくば市などのビル・マンションでは、外壁の赤外線調査や大規模修繕前の現況把握のご相談があります。",
+  ],
+  focusServices: ["solar", "factory-warehouse", "roof-wall", "construction"],
+  serviceNotes: {
+    solar: "野立て・屋根上の太陽光パネルの赤外線点検。発電所の規模に応じた料金の目安を表示しています。",
+    "factory-warehouse": "工業団地・臨海部の工場・倉庫の広い屋根、屋上設備、外壁の確認。",
+    "roof-wall": "ビル・マンションの外壁の撮影と赤外線による外壁調査。台風・強風のあとの屋根の被害確認にも対応します。",
+    construction: "造成・建設現場の進捗記録や定点撮影。",
+  },
+  rules: [
+    "水戸市・つくば市などの市街地の中心部は人口集中地区（DID）にあたり、航空法に基づく許可が必要になる現場があります。",
+    "飛行場の周辺や、国の重要施設・原子力関連施設の周辺などは、飛行が制限される区域があります。対象の区域かどうかを事前に確認します。",
+    "海沿いの現場は風が強い日が多いため、風速の条件を見て日程を決め、強風の予報がある日は変更します。",
+    "東京からの距離によっては、交通費等を別途ご案内する場合があります。",
+    commonRuleNote,
+  ],
+  cities: ["水戸市", "つくば市", "土浦市", "日立市", "ひたちなか市", "鹿嶋市", "古河市", "取手市", "笠間市", "石岡市", "牛久市", "神栖市"],
+  faqs: [
+    {
+      q: "海沿いの工場でも点検できますか？",
+      a: "対応できます。海風が強い日は飛行を見送ることがあるため、風の条件を見て日程を決めます。予備日を含めてご相談ください。",
+    },
+    {
+      q: "規制のある施設の近くでも飛行できますか？",
+      a: "国の重要施設などの周辺は、法令により飛行が禁止・制限されている場合があります。現場の位置を教えていただければ、対象の区域かどうかを確認したうえで、可否をご案内します。",
+    },
+    {
+      q: "東京から遠い現場だと費用は高くなりますか？",
+      a: "点検の料金の目安は同じですが、現地までの距離によっては交通費等を別途ご案内する場合があります。お見積りの段階で内訳をお知らせします。",
+    },
+  ],
+};
+
+export const areas: Record<AreaContent["slug"], AreaContent> = { tokyo, kanagawa, saitama, chiba, gunma, tochigi, ibaraki };
+export const areaList: AreaContent[] = [tokyo, kanagawa, saitama, chiba, gunma, tochigi, ibaraki];
 
 export function getArea(slug: string): AreaContent | undefined {
   return areaList.find((a) => a.slug === slug);

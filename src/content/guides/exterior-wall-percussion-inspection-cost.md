@@ -53,6 +53,6 @@ published: 2026-11-30
 
 当社のドローンによる赤外線外壁調査は {{price:wall-infrared-sqm}}（最低料金 {{price:wall-infrared-min}}）です。たとえば外壁1,000㎡で {{price:wall-example-1000}}、3,000㎡で {{price:wall-example-3000}} が目安です。打診や補修は、施工会社などの作業になります。依頼先の選び方は [ドローン点検業者の選び方](/guides/drone-inspection-company-selection)、費用の考え方は [ドローン外壁調査の費用の目安](/guides/drone-exterior-wall-inspection-cost) もご覧ください。
 
-対応エリアは、[東京](/areas/tokyo)・[神奈川](/areas/kanagawa)・[埼玉](/areas/saitama)・[千葉](/areas/chiba)・[群馬](/areas/gunma)・[栃木](/areas/tochigi)を中心とした関東です。
+対応エリアは、[東京](/areas/tokyo)・[神奈川](/areas/kanagawa)・[埼玉](/areas/saitama)・[千葉](/areas/chiba)・[群馬](/areas/gunma)・[栃木](/areas/tochigi)・[茨城](/areas/ibaraki)を中心とした関東です。
 
 {{service}}

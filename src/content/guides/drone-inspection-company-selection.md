@@ -55,6 +55,6 @@ published: 2026-11-26
 
 ## 当社の考え方
 
-当社の料金は、屋根の可視光簡易点検が {{price:roof-visible}}、赤外線外壁調査が {{price:wall-infrared-sqm}}（最低料金 {{price:wall-infrared-min}}）です。会社の概要と、操縦者・保険についての方針は [会社概要](/about) に記載しています。対応エリアは、[東京](/areas/tokyo)・[神奈川](/areas/kanagawa)・[埼玉](/areas/saitama)・[千葉](/areas/chiba)・[群馬](/areas/gunma)・[栃木](/areas/tochigi)を中心とした関東です。
+当社の料金は、屋根の可視光簡易点検が {{price:roof-visible}}、赤外線外壁調査が {{price:wall-infrared-sqm}}（最低料金 {{price:wall-infrared-min}}）です。会社の概要と、操縦者・保険についての方針は [会社概要](/about) に記載しています。対応エリアは、[東京](/areas/tokyo)・[神奈川](/areas/kanagawa)・[埼玉](/areas/saitama)・[千葉](/areas/chiba)・[群馬](/areas/gunma)・[栃木](/areas/tochigi)・[茨城](/areas/ibaraki)を中心とした関東です。
 
 {{service}}

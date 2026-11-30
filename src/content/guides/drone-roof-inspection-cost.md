@@ -63,6 +63,6 @@ published: 2026-11-23
 
 ## 見積の進め方
 
-当社では、60秒の簡易見積で、連絡先を入力する前に概算料金をご確認いただけます。そのうえで、正式なお見積り（無料）をご依頼ください。対応エリアは、[東京](/areas/tokyo)・[神奈川](/areas/kanagawa)・[埼玉](/areas/saitama)・[千葉](/areas/chiba)・[群馬](/areas/gunma)・[栃木](/areas/tochigi)を中心とした関東です。台風のあとの確認は [台風・強風のあとの屋根の被害確認](/guides/typhoon-roof-damage-check) もご覧ください。
+当社では、60秒の簡易見積で、連絡先を入力する前に概算料金をご確認いただけます。そのうえで、正式なお見積り（無料）をご依頼ください。対応エリアは、[東京](/areas/tokyo)・[神奈川](/areas/kanagawa)・[埼玉](/areas/saitama)・[千葉](/areas/chiba)・[群馬](/areas/gunma)・[栃木](/areas/tochigi)・[茨城](/areas/ibaraki)を中心とした関東です。台風のあとの確認は [台風・強風のあとの屋根の被害確認](/guides/typhoon-roof-damage-check) もご覧ください。
 
 {{service}}
