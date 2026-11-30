@@ -56,6 +56,6 @@ published: 2026-11-24
 
 当社の赤外線外壁調査は {{price:wall-infrared-sqm}}（最低料金 {{price:wall-infrared-min}}）、屋根の可視光簡易点検は {{price:roof-visible}} から相談できます。実際の金額は、建物の規模や現場の条件で変わります。60秒の簡易見積で、概算をご確認いただけます。
 
-工事の前の調査については [マンション大規模修繕の前の劣化調査](/guides/mansion-large-scale-repair-survey)、報告書の中身は [ドローン点検の報告書には何が書いてあるか](/guides/drone-inspection-report-contents) をご覧ください。対応エリアは、[東京](/areas/tokyo)・[神奈川](/areas/kanagawa)・[埼玉](/areas/saitama)・[千葉](/areas/chiba)・[群馬](/areas/gunma)・[栃木](/areas/tochigi)を中心とした関東です。
+工事の前の調査については [マンション大規模修繕の前の劣化調査](/guides/mansion-large-scale-repair-survey)、報告書の中身は [ドローン点検の報告書には何が書いてあるか](/guides/drone-inspection-report-contents) をご覧ください。対応エリアは、[東京](/areas/tokyo)・[神奈川](/areas/kanagawa)・[埼玉](/areas/saitama)・[千葉](/areas/chiba)・[群馬](/areas/gunma)・[栃木](/areas/tochigi)・[茨城](/areas/ibaraki)を中心とした関東です。
 
 {{service}}

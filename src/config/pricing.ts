@@ -117,6 +117,7 @@ export const pricing = {
     { id: "chiba", label: "千葉県" },
     { id: "gunma", label: "群馬県" },
     { id: "tochigi", label: "栃木県" },
+    { id: "ibaraki", label: "茨城県" },
     { id: "other", label: "その他" },
   ] as Opt[],
 

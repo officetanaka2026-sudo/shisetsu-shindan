@@ -73,6 +73,6 @@ published: 2026-11-20
 
 ## まとめ
 
-ドローン点検の報告書は、撮影位置図・番号付きの写真・異常の候補の一覧を番号でつなぎ、修繕の見積や社内の報告にそのまま使える形にしたものです。施設診断技研では、関東（[東京](/areas/tokyo)・[神奈川](/areas/kanagawa)・[埼玉](/areas/saitama)・[千葉](/areas/chiba)・[群馬](/areas/gunma)・[栃木](/areas/tochigi)）の建物・設備の点検結果を、報告書と撮影データでお渡しします。工場・倉庫の屋根は [工場・倉庫の屋根点検](/guides/factory-roof-inspection)、管理会社さま・施工会社さまは [施工会社・管理会社さまへ](/partners) もご覧ください。
+ドローン点検の報告書は、撮影位置図・番号付きの写真・異常の候補の一覧を番号でつなぎ、修繕の見積や社内の報告にそのまま使える形にしたものです。施設診断技研では、関東（[東京](/areas/tokyo)・[神奈川](/areas/kanagawa)・[埼玉](/areas/saitama)・[千葉](/areas/chiba)・[群馬](/areas/gunma)・[栃木](/areas/tochigi)・[茨城](/areas/ibaraki)）の建物・設備の点検結果を、報告書と撮影データでお渡しします。工場・倉庫の屋根は [工場・倉庫の屋根点検](/guides/factory-roof-inspection)、管理会社さま・施工会社さまは [施工会社・管理会社さまへ](/partners) もご覧ください。
 
 {{service}}

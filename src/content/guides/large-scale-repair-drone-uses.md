@@ -52,6 +52,6 @@ published: 2026-11-30
 
 ## 費用の目安
 
-当社の赤外線外壁調査は {{price:wall-infrared-sqm}}（最低料金 {{price:wall-infrared-min}}）、屋根の可視光簡易点検は {{price:roof-visible}} から相談できます。たとえば外壁1,000㎡で {{price:wall-example-1000}} が目安です。実際の金額は、建物の規模や条件で変わります。対応エリアは、[東京](/areas/tokyo)・[神奈川](/areas/kanagawa)・[埼玉](/areas/saitama)・[千葉](/areas/chiba)・[群馬](/areas/gunma)・[栃木](/areas/tochigi)を中心とした関東です。
+当社の赤外線外壁調査は {{price:wall-infrared-sqm}}（最低料金 {{price:wall-infrared-min}}）、屋根の可視光簡易点検は {{price:roof-visible}} から相談できます。たとえば外壁1,000㎡で {{price:wall-example-1000}} が目安です。実際の金額は、建物の規模や条件で変わります。対応エリアは、[東京](/areas/tokyo)・[神奈川](/areas/kanagawa)・[埼玉](/areas/saitama)・[千葉](/areas/chiba)・[群馬](/areas/gunma)・[栃木](/areas/tochigi)・[茨城](/areas/ibaraki)を中心とした関東です。
 
 {{service}}
