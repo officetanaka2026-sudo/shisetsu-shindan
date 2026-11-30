@@ -65,6 +65,6 @@ published: 2026-11-16
 
 ## まとめ
 
-工場の外壁点検は、ALCパネルの目地、金属外壁のさび、取付金物、外壁の下部など、材料ごとに傷みやすい場所を外壁全体で確認することが大切です。施設診断技研では、関東（[東京](/areas/tokyo)・[神奈川](/areas/kanagawa)・[埼玉](/areas/saitama)・[千葉](/areas/chiba)・[群馬](/areas/gunma)・[栃木](/areas/tochigi)）の工場・倉庫の屋根と外壁をドローンで撮影し、写真番号と撮影位置で整理した報告書をお渡しします。屋根の点検は [工場・倉庫の屋根点検](/guides/factory-roof-inspection)、修理会社さま・管理会社さまからのご依頼は [施工会社・管理会社さまへ](/partners) もご覧ください。
+工場の外壁点検は、ALCパネルの目地、金属外壁のさび、取付金物、外壁の下部など、材料ごとに傷みやすい場所を外壁全体で確認することが大切です。施設診断技研では、関東（[東京](/areas/tokyo)・[神奈川](/areas/kanagawa)・[埼玉](/areas/saitama)・[千葉](/areas/chiba)・[群馬](/areas/gunma)・[栃木](/areas/tochigi)・[茨城](/areas/ibaraki)）の工場・倉庫の屋根と外壁をドローンで撮影し、写真番号と撮影位置で整理した報告書をお渡しします。屋根の点検は [工場・倉庫の屋根点検](/guides/factory-roof-inspection)、修理会社さま・管理会社さまからのご依頼は [施工会社・管理会社さまへ](/partners) もご覧ください。
 
 {{service}}

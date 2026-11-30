@@ -43,6 +43,6 @@ published: 2026-11-25
 
 当社のドローン点検は、可視光の撮影を中心に、赤外線外壁調査も組み合わせます。屋根の可視光簡易点検は {{price:roof-visible}}、赤外線外壁調査は {{price:wall-infrared-sqm}}（最低料金 {{price:wall-infrared-min}}）からご相談いただけます。ドローンで分からない内容は、報告書の中で「追加の調査が必要な可能性がある箇所」として整理します。報告書の中身は [ドローン点検の報告書には何が書いてあるか](/guides/drone-inspection-report-contents) をご覧ください。
 
-対応エリアは、[東京](/areas/tokyo)・[神奈川](/areas/kanagawa)・[埼玉](/areas/saitama)・[千葉](/areas/chiba)・[群馬](/areas/gunma)・[栃木](/areas/tochigi)を中心とした関東です。
+対応エリアは、[東京](/areas/tokyo)・[神奈川](/areas/kanagawa)・[埼玉](/areas/saitama)・[千葉](/areas/chiba)・[群馬](/areas/gunma)・[栃木](/areas/tochigi)・[茨城](/areas/ibaraki)を中心とした関東です。
 
 {{service}}
