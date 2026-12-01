@@ -49,5 +49,6 @@
 | 31 | 公開 | 大規模修繕 1年点検 | 大規模修繕後の1年点検（アフター点検）で確認する場所とドローンでできること | roof-wall | large-scale-repair-one-year-inspection | 日次タスク外で追加済み |
 | 32 | 公開 | ドローン点検 向かない 限界 | ドローン点検が向かないケースと、ほかの方法との使い分け | roof-wall | drone-inspection-limits | 日次タスク外で追加済み |
 | 33 | 公開 | 大規模修繕 ドローン 活用 | 大規模修繕の工程ごとのドローン活用場面 | roof-wall | large-scale-repair-drone-uses | 日次タスク外で追加済み |
+| 34 | 公開 | 工場 屋根点検 費用 | 工場・倉庫の屋根点検の費用（ドローンと足場・高所作業車の違い） | factory-warehouse | factory-roof-inspection-cost | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
