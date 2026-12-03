@@ -50,5 +50,10 @@
 | 32 | 公開 | ドローン点検 向かない 限界 | ドローン点検が向かないケースと、ほかの方法との使い分け | roof-wall | drone-inspection-limits | 日次タスク外で追加済み |
 | 33 | 公開 | 大規模修繕 ドローン 活用 | 大規模修繕の工程ごとのドローン活用場面 | roof-wall | large-scale-repair-drone-uses | 日次タスク外で追加済み |
 | 34 | 公開 | 工場 屋根点検 費用 | 工場・倉庫の屋根点検の費用（ドローンと足場・高所作業車の違い） | factory-warehouse | factory-roof-inspection-cost | 日次タスク外で追加済み |
+| 35 | 公開 | 太陽光 赤外線点検 天候 時間帯 | 太陽光パネルの赤外線点検に向く天気・時間帯・季節 | solar | solar-infrared-inspection-conditions | 日次タスク外で追加済み |
+| 36 | 公開 | 竣工10年 外壁調査 定期報告 | 竣工10年の外壁調査（全面打診とドローン赤外線） | roof-wall | periodic-inspection-exterior-wall-10years | 日次タスク外で追加済み（#2・#1 と近い） |
+| 37 | 公開 | 屋根 太陽光 設置前 点検 | 屋根に太陽光を載せる前に確認したい屋根の状態 | factory-warehouse | rooftop-solar-install-roof-check | 日次タスク外で追加済み |
+| 38 | 公開 | ドローン点検 依頼 流れ | 問い合わせから報告書の受け取りまでの流れ | roof-wall | drone-inspection-request-flow | 日次タスク外で追加済み |
+| 39 | 公開 | ドローン点検 見積書 見方 | 見積書を比べるときに確認したい項目 | roof-wall | drone-inspection-quote-how-to-read | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
