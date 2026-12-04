@@ -27,14 +27,14 @@
 | 9 | 未着手 | 横浜 太陽光 ドローン点検 | 横浜・川崎周辺の発電所や屋根上設備の点検の注意点 | solar | | 地域記事 |
 | 10 | 公開 | 工場 屋根 雨漏り 調査 | 工場・倉庫の雨漏りの原因の探し方とドローン調査 | factory-warehouse | factory-warehouse-roof-leak-cause | 日次タスク外で追加済み |
 | 11 | 公開 | 外壁タイル 浮き 調査方法 | 打診・赤外線・ドローンの比較と精度の限界 | roof-wall | exterior-wall-tile-delamination | 日次タスク外で追加済み |
-| 12 | 未着手 | 太陽光 パネル 割れ 見分け方 | 割れ・クラスタ故障・バイパスダイオード故障の見分け方 | solar | | |
+| 12 | 公開 | 太陽光 パネル 割れ 見分け方 | 割れ・クラスタ故障・バイパスダイオード故障の見分け方 | solar | solar-panel-crack-check | 日次タスク外で追加済み |
 | 13 | 未着手 | 建設現場 進捗写真 発注者 報告 | 発注者報告用の写真の撮り方と整理方法 | construction | | |
 | 14 | 公開 | ドローン 飛行許可 点検 DID | 点検でドローンを飛ばすときの許可・承認の考え方（依頼者が知るべきこと） | roof-wall | drone-inspection-permission-preparation | 日次タスク外で追加済み（依頼者側の準備も含む） |
 | 15 | 未着手 | 屋根 ドローン点検 メリット デメリット | 屋根点検にドローンを使う利点と限界 | roof-wall | | #30・#32 と重なるので、書くなら屋根に絞って重複を避ける |
 | 16 | 公開 | 赤外線調査 天候 時間帯 | 赤外線調査に適した季節・天候・時間帯 | roof-wall | infrared-exterior-wall-inspection-conditions | 日次タスク外で追加済み |
-| 17 | 未着手 | 太陽光 O&M 点検 頻度 | 年次点検の計画の立て方と記録の残し方 | solar | | 継続案件向け |
+| 17 | 公開 | 太陽光 O&M 点検 頻度 | 年次点検の計画の立て方と記録の残し方 | solar | solar-inspection-frequency | 日次タスク外で追加済み（点検頻度） |
 | 18 | 公開 | 大規模修繕 事前調査 ドローン | 大規模修繕の前に外壁の劣化範囲を把握する方法 | roof-wall | mansion-large-scale-repair-survey | 塗装・修繕会社向け。日次タスク外で追加済み |
-| 19 | 未着手 | 倉庫 屋根 劣化 点検 頻度 | 折板屋根・スレート屋根の劣化サインと点検頻度 | factory-warehouse | | |
+| 19 | 公開 | 倉庫 屋根 劣化 点検 頻度 | 折板屋根・スレート屋根の劣化サインと点検頻度 | factory-warehouse | factory-folded-roof-rust-check | 日次タスク外で追加済み（折板屋根） |
 | 20 | 未着手 | 千葉 太陽光 ドローン点検 | 千葉県の野立て発電所の点検の注意点 | solar | | 地域記事 |
 | 21 | 未着手 | 埼玉 外壁調査 ドローン | 埼玉県で依頼するときの流れと注意点 | roof-wall | | 地域記事 |
 | 22 | 未着手 | 東京 ドローン 点検 規制 | 東京23区（ほぼ全域がDID）での点検撮影の考え方 | roof-wall | | 地域記事 |
@@ -55,5 +55,7 @@
 | 37 | 公開 | 屋根 太陽光 設置前 点検 | 屋根に太陽光を載せる前に確認したい屋根の状態 | factory-warehouse | rooftop-solar-install-roof-check | 日次タスク外で追加済み |
 | 38 | 公開 | ドローン点検 依頼 流れ | 問い合わせから報告書の受け取りまでの流れ | roof-wall | drone-inspection-request-flow | 日次タスク外で追加済み |
 | 39 | 公開 | ドローン点検 見積書 見方 | 見積書を比べるときに確認したい項目 | roof-wall | drone-inspection-quote-how-to-read | 日次タスク外で追加済み |
+| 40 | 公開 | 外壁 シーリング 劣化 調査 | 外壁シーリング（目地）の劣化の見方と対応 | roof-wall | exterior-wall-sealing-deterioration | 日次タスク外で追加済み |
+| 41 | 公開 | 外壁 白華 サビ汁 原因 | 外壁の白華やサビ汁のサインと調査の考え方 | roof-wall | exterior-wall-efflorescence-rust-stain | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
