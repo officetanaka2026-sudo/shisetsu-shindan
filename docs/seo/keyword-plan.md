@@ -57,5 +57,10 @@
 | 39 | 公開 | ドローン点検 見積書 見方 | 見積書を比べるときに確認したい項目 | roof-wall | drone-inspection-quote-how-to-read | 日次タスク外で追加済み |
 | 40 | 公開 | 外壁 シーリング 劣化 調査 | 外壁シーリング（目地）の劣化の見方と対応 | roof-wall | exterior-wall-sealing-deterioration | 日次タスク外で追加済み |
 | 41 | 公開 | 外壁 白華 サビ汁 原因 | 外壁の白華やサビ汁のサインと調査の考え方 | roof-wall | exterior-wall-efflorescence-rust-stain | 日次タスク外で追加済み |
+| 42 | 公開 | 屋上設備 点検 ドローン | 屋上設備（室外機・高架水槽・架台）をドローンで確認する方法 | roof-wall | rooftop-equipment-drone-check | 日次タスク外で追加済み |
+| 43 | 公開 | 鉄骨 サビ 点検 工場 | 工場・倉庫の鉄骨・外壁のサビの確認範囲 | factory-warehouse | factory-steel-frame-rust-check | 日次タスク外で追加済み |
+| 44 | 公開 | 管理組合 外壁調査 説明 | 管理組合への外壁調査の説明資料づくり | roof-wall | kanri-kumiai-survey-explanation | 日次タスク外で追加済み |
+| 45 | 公開 | 台風 大雪 太陽光 点検 | 台風・大雪のあとの太陽光発電所の点検 | solar | solar-after-storm-snow-check | 日次タスク外で追加済み |
+| 46 | 公開 | シーリング ドローン 確認 | シーリング劣化をドローンで確認できる範囲と限界 | roof-wall | exterior-wall-sealing-drone-check | 日次タスク外で追加済み（#40 と近い） |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
