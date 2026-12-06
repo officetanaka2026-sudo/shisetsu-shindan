@@ -62,5 +62,10 @@
 | 44 | 公開 | 管理組合 外壁調査 説明 | 管理組合への外壁調査の説明資料づくり | roof-wall | kanri-kumiai-survey-explanation | 日次タスク外で追加済み |
 | 45 | 公開 | 台風 大雪 太陽光 点検 | 台風・大雪のあとの太陽光発電所の点検 | solar | solar-after-storm-snow-check | 日次タスク外で追加済み |
 | 46 | 公開 | シーリング ドローン 確認 | シーリング劣化をドローンで確認できる範囲と限界 | roof-wall | exterior-wall-sealing-drone-check | 日次タスク外で追加済み（#40 と近い） |
+| 47 | 公開 | 太陽光 汚れ 鳥のふん 発電 | 太陽光パネルの汚れ・鳥のふんの影響と確認方法 | solar | solar-panel-dirt-bird-check | 日次タスク外で追加済み |
+| 48 | 公開 | 太陽光 雑草 影 対策 | 太陽光発電所の雑草・影の確認ポイント | solar | solar-grass-shade-check | 日次タスク外で追加済み |
+| 49 | 公開 | 外壁 雨漏り 原因調査 | 外壁からの雨漏りの原因調査とドローンで分かる範囲 | roof-wall | exterior-wall-rain-leak-cause-survey | 日次タスク外で追加済み |
+| 50 | 公開 | パラペット 笠木 点検 | パラペット・笠木の点検ポイント | roof-wall | parapet-coping-inspection | 日次タスク外で追加済み |
+| 51 | 公開 | 採光板 トップライト 劣化 | 工場・倉庫の採光板の劣化点検 | factory-warehouse | factory-skylight-roof-check | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
