@@ -67,5 +67,10 @@
 | 49 | 公開 | 外壁 雨漏り 原因調査 | 外壁からの雨漏りの原因調査とドローンで分かる範囲 | roof-wall | exterior-wall-rain-leak-cause-survey | 日次タスク外で追加済み |
 | 50 | 公開 | パラペット 笠木 点検 | パラペット・笠木の点検ポイント | roof-wall | parapet-coping-inspection | 日次タスク外で追加済み |
 | 51 | 公開 | 採光板 トップライト 劣化 | 工場・倉庫の採光板の劣化点検 | factory-warehouse | factory-skylight-roof-check | 日次タスク外で追加済み |
+| 52 | 公開 | 太陽光 ケーブル 配線 劣化 | 太陽光発電所のケーブル・配線の傷みの確認ポイント | solar | solar-cable-wiring-check | 日次タスク外で追加済み |
+| 53 | 公開 | 外壁 チョーキング 塗り替え | 外壁のチョーキングと塗膜の劣化 | roof-wall | exterior-wall-chalking-paint-check | 日次タスク外で追加済み |
+| 54 | 公開 | 軒天 劣化 点検 | 軒天・軒裏の劣化点検 | roof-wall | eaves-soffit-inspection | 日次タスク外で追加済み |
+| 55 | 公開 | ベンチレーター 点検 工場 | 工場・倉庫の屋根のベンチレーターの点検 | factory-warehouse | factory-roof-ventilator-check | 日次タスク外で追加済み |
+| 56 | 公開 | ドローン点検 天候 風 雨 | ドローン点検が天候で延期になる目安と日程の組み方 | roof-wall | drone-inspection-weather-conditions | 日次タスク外で追加済み（#16 と近い） |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
