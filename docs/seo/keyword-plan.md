@@ -72,5 +72,10 @@
 | 54 | 公開 | 軒天 劣化 点検 | 軒天・軒裏の劣化点検 | roof-wall | eaves-soffit-inspection | 日次タスク外で追加済み |
 | 55 | 公開 | ベンチレーター 点検 工場 | 工場・倉庫の屋根のベンチレーターの点検 | factory-warehouse | factory-roof-ventilator-check | 日次タスク外で追加済み |
 | 56 | 公開 | ドローン点検 天候 風 雨 | ドローン点検が天候で延期になる目安と日程の組み方 | roof-wall | drone-inspection-weather-conditions | 日次タスク外で追加済み（#16 と近い） |
+| 57 | 公開 | パワコン 点検 異常 | 太陽光のパワコンの点検と異常のサイン | solar | solar-pcs-inverter-check | 日次タスク外で追加済み |
+| 58 | 公開 | 太陽光 架台 サビ | 太陽光パネルの架台のサビ・緩みの確認 | solar | solar-mounting-frame-rust-check | 日次タスク外で追加済み |
+| 59 | 公開 | スレート屋根 割れ 点検 工場 | 工場・倉庫のスレート屋根の割れ・欠けの点検 | factory-warehouse | factory-slate-roof-crack-check | 日次タスク外で追加済み |
+| 60 | 公開 | 工場 雨どい 排水 点検 | 工場・倉庫の雨どい・屋根の排水の点検 | factory-warehouse | factory-roof-gutter-drain-check | 日次タスク外で追加済み |
+| 61 | 公開 | バルコニー 外廊下 劣化 | バルコニー・外廊下の傷みの確認 | roof-wall | exterior-wall-balcony-check | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
