@@ -77,5 +77,10 @@
 | 59 | 公開 | スレート屋根 割れ 点検 工場 | 工場・倉庫のスレート屋根の割れ・欠けの点検 | factory-warehouse | factory-slate-roof-crack-check | 日次タスク外で追加済み |
 | 60 | 公開 | 工場 雨どい 排水 点検 | 工場・倉庫の雨どい・屋根の排水の点検 | factory-warehouse | factory-roof-gutter-drain-check | 日次タスク外で追加済み |
 | 61 | 公開 | バルコニー 外廊下 劣化 | バルコニー・外廊下の傷みの確認 | roof-wall | exterior-wall-balcony-check | 日次タスク外で追加済み |
+| 62 | 公開 | コンクリート 爆裂 外壁 | 外壁・バルコニーのコンクリートの爆裂の確認 | roof-wall | concrete-spalling-exterior-check | 日次タスク外で追加済み |
+| 63 | 公開 | 太陽光 発電量 データ 見方 | 太陽光の発電量データの見方 | solar | solar-monitoring-data-check | 日次タスク外で追加済み（#7 と近い） |
+| 64 | 公開 | 工場 屋根 雪 点検 | 工場・倉庫の屋根の雪への備えと降雪後の確認 | factory-warehouse | factory-snow-roof-check | 日次タスク外で追加済み |
+| 65 | 公開 | 窓まわり サッシ 雨漏り | 窓まわり（サッシ）の雨漏り・シーリング劣化の確認 | roof-wall | exterior-wall-window-sash-leak-check | 日次タスク外で追加済み |
+| 66 | 公開 | 太陽光 落雷 点検 | 太陽光発電所の落雷後の確認 | solar | solar-lightning-damage-check | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
