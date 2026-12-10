@@ -82,5 +82,10 @@
 | 64 | 公開 | 工場 屋根 雪 点検 | 工場・倉庫の屋根の雪への備えと降雪後の確認 | factory-warehouse | factory-snow-roof-check | 日次タスク外で追加済み |
 | 65 | 公開 | 窓まわり サッシ 雨漏り | 窓まわり（サッシ）の雨漏り・シーリング劣化の確認 | roof-wall | exterior-wall-window-sash-leak-check | 日次タスク外で追加済み |
 | 66 | 公開 | 太陽光 落雷 点検 | 太陽光発電所の落雷後の確認 | solar | solar-lightning-damage-check | 日次タスク外で追加済み |
+| 67 | 公開 | 太陽光 フェンス 点検 | 太陽光発電所のフェンス・周囲の点検 | solar | solar-fence-security-check | 日次タスク外で追加済み |
+| 68 | 公開 | 太陽光パネル 経年劣化 | 太陽光パネルの経年劣化の見方 | solar | solar-panel-aging-degradation-check | 日次タスク外で追加済み |
+| 69 | 公開 | 外壁 塗膜 剥がれ 膨れ | 外壁の塗膜の剥がれ・膨れの点検 | roof-wall | exterior-wall-paint-peeling-blister-check | 日次タスク外で追加済み |
+| 70 | 公開 | 棟板金 浮き 点検 | 棟板金の浮き・釘抜けの点検 | roof-wall | roof-ridge-board-check | 日次タスク外で追加済み |
+| 71 | 公開 | 折板屋根 ボルト 点検 | 工場の折板屋根のボルト・固定部の点検 | factory-warehouse | factory-folded-roof-bolt-check | 日次タスク外で追加済み（#19 と近い） |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
