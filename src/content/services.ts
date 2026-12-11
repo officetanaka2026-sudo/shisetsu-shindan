@@ -81,7 +81,7 @@ const solar: ServiceContent = {
     c.area,
     c.free,
   ],
-  guides: ["solar-panel-hot-spot", "solar-inspection-method", "solar-output-drop-causes", "solar-inspection-cost", "solar-infrared-inspection-conditions", "solar-panel-crack-check", "solar-inspection-frequency", "solar-after-storm-snow-check", "solar-panel-dirt-bird-check", "solar-grass-shade-check", "solar-cable-wiring-check", "solar-pcs-inverter-check", "solar-mounting-frame-rust-check", "solar-monitoring-data-check", "solar-lightning-damage-check", "solar-fence-security-check", "solar-panel-aging-degradation-check"],
+  guides: ["solar-panel-hot-spot", "solar-inspection-method", "solar-output-drop-causes", "solar-inspection-cost", "solar-infrared-inspection-conditions", "solar-panel-crack-check", "solar-inspection-frequency", "solar-after-storm-snow-check", "solar-panel-dirt-bird-check", "solar-grass-shade-check", "solar-cable-wiring-check", "solar-pcs-inverter-check", "solar-mounting-frame-rust-check", "solar-monitoring-data-check", "solar-lightning-damage-check", "solar-fence-security-check", "solar-panel-aging-degradation-check", "solar-insurance-claim-check", "solar-sale-transfer-inspection"],
   extraSections: [
     {
       id: "conditions",
@@ -261,7 +261,7 @@ const roofWall: ServiceContent = {
     c.noFly,
     c.report,
   ],
-  guides: ["drone-exterior-wall-inspection", "drone-exterior-wall-inspection-cost", "infrared-exterior-wall-inspection", "drone-vs-scaffold-inspection", "typhoon-roof-damage-check", "mansion-large-scale-repair-survey", "rooftop-waterproofing-inspection", "drone-inspection-permission-preparation", "exterior-wall-tile-delamination", "drone-inspection-report-contents", "drone-roof-inspection-cost", "large-scale-repair-one-year-inspection", "drone-inspection-limits", "drone-inspection-company-selection", "exterior-wall-crack-inspection", "exterior-wall-percussion-inspection-cost", "large-scale-repair-drone-uses", "infrared-exterior-wall-inspection-conditions", "periodic-inspection-exterior-wall-10years", "drone-inspection-request-flow", "drone-inspection-quote-how-to-read", "exterior-wall-sealing-deterioration", "exterior-wall-efflorescence-rust-stain", "rooftop-equipment-drone-check", "kanri-kumiai-survey-explanation", "exterior-wall-sealing-drone-check", "exterior-wall-rain-leak-cause-survey", "parapet-coping-inspection", "exterior-wall-chalking-paint-check", "eaves-soffit-inspection", "drone-inspection-weather-conditions", "exterior-wall-balcony-check", "concrete-spalling-exterior-check", "exterior-wall-window-sash-leak-check", "exterior-wall-paint-peeling-blister-check", "roof-ridge-board-check", "12jo-inspection-drone-infrared"],
+  guides: ["drone-exterior-wall-inspection", "drone-exterior-wall-inspection-cost", "infrared-exterior-wall-inspection", "drone-vs-scaffold-inspection", "typhoon-roof-damage-check", "mansion-large-scale-repair-survey", "rooftop-waterproofing-inspection", "drone-inspection-permission-preparation", "exterior-wall-tile-delamination", "drone-inspection-report-contents", "drone-roof-inspection-cost", "large-scale-repair-one-year-inspection", "drone-inspection-limits", "drone-inspection-company-selection", "exterior-wall-crack-inspection", "exterior-wall-percussion-inspection-cost", "large-scale-repair-drone-uses", "infrared-exterior-wall-inspection-conditions", "periodic-inspection-exterior-wall-10years", "drone-inspection-request-flow", "drone-inspection-quote-how-to-read", "exterior-wall-sealing-deterioration", "exterior-wall-efflorescence-rust-stain", "rooftop-equipment-drone-check", "kanri-kumiai-survey-explanation", "exterior-wall-sealing-drone-check", "exterior-wall-rain-leak-cause-survey", "parapet-coping-inspection", "exterior-wall-chalking-paint-check", "eaves-soffit-inspection", "drone-inspection-weather-conditions", "exterior-wall-balcony-check", "concrete-spalling-exterior-check", "exterior-wall-window-sash-leak-check", "exterior-wall-paint-peeling-blister-check", "roof-ridge-board-check", "exterior-wall-moss-algae-check", "exterior-wall-expansion-joint-check", "12jo-inspection-drone-infrared"],
   extraSections: [
     {
       id: "visible-infrared",
@@ -388,7 +388,7 @@ const factory: ServiceContent = {
     c.rain,
     c.noFly,
   ],
-  guides: ["factory-roof-inspection", "factory-roof-inspection-cost", "typhoon-roof-damage-check", "factory-warehouse-roof-leak-cause", "factory-exterior-wall-inspection", "rooftop-solar-install-roof-check", "factory-folded-roof-rust-check", "factory-steel-frame-rust-check", "factory-skylight-roof-check", "factory-roof-ventilator-check", "factory-slate-roof-crack-check", "factory-roof-gutter-drain-check", "factory-snow-roof-check", "factory-folded-roof-bolt-check"],
+  guides: ["factory-roof-inspection", "factory-roof-inspection-cost", "typhoon-roof-damage-check", "factory-warehouse-roof-leak-cause", "factory-exterior-wall-inspection", "rooftop-solar-install-roof-check", "factory-folded-roof-rust-check", "factory-steel-frame-rust-check", "factory-skylight-roof-check", "factory-roof-ventilator-check", "factory-slate-roof-crack-check", "factory-roof-gutter-drain-check", "factory-snow-roof-check", "factory-folded-roof-bolt-check", "factory-wall-siding-rust-check"],
   extraSections: [
     {
       id: "comprehensive",

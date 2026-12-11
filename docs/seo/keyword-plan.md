@@ -87,5 +87,10 @@
 | 69 | 公開 | 外壁 塗膜 剥がれ 膨れ | 外壁の塗膜の剥がれ・膨れの点検 | roof-wall | exterior-wall-paint-peeling-blister-check | 日次タスク外で追加済み |
 | 70 | 公開 | 棟板金 浮き 点検 | 棟板金の浮き・釘抜けの点検 | roof-wall | roof-ridge-board-check | 日次タスク外で追加済み |
 | 71 | 公開 | 折板屋根 ボルト 点検 | 工場の折板屋根のボルト・固定部の点検 | factory-warehouse | factory-folded-roof-bolt-check | 日次タスク外で追加済み（#19 と近い） |
+| 72 | 公開 | 太陽光 保険 災害 記録 | 太陽光発電所の保険と被害の記録 | solar | solar-insurance-claim-check | 日次タスク外で追加済み |
+| 73 | 公開 | 太陽光 売却 譲渡 点検 | 太陽光発電所の売却・譲渡前の点検 | solar | solar-sale-transfer-inspection | 日次タスク外で追加済み |
+| 74 | 公開 | 外壁 コケ 藻 カビ | 外壁のコケ・藻・カビの確認 | roof-wall | exterior-wall-moss-algae-check | 日次タスク外で追加済み |
+| 75 | 公開 | エキスパンションジョイント 点検 | 外壁の目地・エキスパンションジョイントの点検 | roof-wall | exterior-wall-expansion-joint-check | 日次タスク外で追加済み |
+| 76 | 公開 | 工場 外壁 波板 サビ | 工場・倉庫の外壁（波板・サイディング）のサビ・割れ点検 | factory-warehouse | factory-wall-siding-rust-check | 日次タスク外で追加済み（#43 と近い） |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
