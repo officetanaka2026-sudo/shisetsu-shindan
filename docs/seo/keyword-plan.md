@@ -92,5 +92,10 @@
 | 74 | 公開 | 外壁 コケ 藻 カビ | 外壁のコケ・藻・カビの確認 | roof-wall | exterior-wall-moss-algae-check | 日次タスク外で追加済み |
 | 75 | 公開 | エキスパンションジョイント 点検 | 外壁の目地・エキスパンションジョイントの点検 | roof-wall | exterior-wall-expansion-joint-check | 日次タスク外で追加済み |
 | 76 | 公開 | 工場 外壁 波板 サビ | 工場・倉庫の外壁（波板・サイディング）のサビ・割れ点検 | factory-warehouse | factory-wall-siding-rust-check | 日次タスク外で追加済み（#43 と近い） |
+| 77 | 公開 | 太陽光 保証 切れ 点検 | 太陽光発電設備の保証期間が切れる前の点検 | solar | solar-warranty-expiry-inspection | 日次タスク外で追加済み |
+| 78 | 公開 | 外壁 配管 貫通部 | 外壁の配管・ダクト貫通部の点検 | roof-wall | exterior-wall-pipe-penetration-check | 日次タスク外で追加済み |
+| 79 | 公開 | 雨樋 詰まり 点検 | 雨樋の詰まり・外れの点検 | roof-wall | roof-gutter-check | 日次タスク外で追加済み（#60 と近い） |
+| 80 | 公開 | 屋根 谷部 雨漏り | 屋根の谷部・取り合い部の点検 | roof-wall | roof-valley-flashing-check | 日次タスク外で追加済み |
+| 81 | 公開 | 工場 屋根 遮熱 断熱 | 工場・倉庫の屋根の遮熱・断熱の状態確認 | factory-warehouse | factory-roof-heat-insulation-check | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
