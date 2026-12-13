@@ -28,7 +28,7 @@
 | 10 | 公開 | 工場 屋根 雨漏り 調査 | 工場・倉庫の雨漏りの原因の探し方とドローン調査 | factory-warehouse | factory-warehouse-roof-leak-cause | 日次タスク外で追加済み |
 | 11 | 公開 | 外壁タイル 浮き 調査方法 | 打診・赤外線・ドローンの比較と精度の限界 | roof-wall | exterior-wall-tile-delamination | 日次タスク外で追加済み |
 | 12 | 公開 | 太陽光 パネル 割れ 見分け方 | 割れ・クラスタ故障・バイパスダイオード故障の見分け方 | solar | solar-panel-crack-check | 日次タスク外で追加済み |
-| 13 | 未着手 | 建設現場 進捗写真 発注者 報告 | 発注者報告用の写真の撮り方と整理方法 | construction | | |
+| 13 | 公開 | 建設現場 進捗写真 発注者 報告 | 発注者報告用の写真の撮り方と整理方法 | construction | construction-drone-progress-report-sharing | 日次タスク外で追加済み |
 | 14 | 公開 | ドローン 飛行許可 点検 DID | 点検でドローンを飛ばすときの許可・承認の考え方（依頼者が知るべきこと） | roof-wall | drone-inspection-permission-preparation | 日次タスク外で追加済み（依頼者側の準備も含む） |
 | 15 | 未着手 | 屋根 ドローン点検 メリット デメリット | 屋根点検にドローンを使う利点と限界 | roof-wall | | #30・#32 と重なるので、書くなら屋根に絞って重複を避ける |
 | 16 | 公開 | 赤外線調査 天候 時間帯 | 赤外線調査に適した季節・天候・時間帯 | roof-wall | infrared-exterior-wall-inspection-conditions | 日次タスク外で追加済み |
@@ -97,5 +97,9 @@
 | 79 | 公開 | 雨樋 詰まり 点検 | 雨樋の詰まり・外れの点検 | roof-wall | roof-gutter-check | 日次タスク外で追加済み（#60 と近い） |
 | 80 | 公開 | 屋根 谷部 雨漏り | 屋根の谷部・取り合い部の点検 | roof-wall | roof-valley-flashing-check | 日次タスク外で追加済み |
 | 81 | 公開 | 工場 屋根 遮熱 断熱 | 工場・倉庫の屋根の遮熱・断熱の状態確認 | factory-warehouse | factory-roof-heat-insulation-check | 日次タスク外で追加済み |
+| 82 | 公開 | 外壁 取付物 看板 点検 | 外壁の取付物（看板・室外機・手すり）の点検 | roof-wall | exterior-wall-attachment-check | 日次タスク外で追加済み |
+| 83 | 公開 | 工場 ガラリ 換気口 点検 | 工場・倉庫の外壁ガラリ・換気口の点検 | factory-warehouse | factory-wall-louver-vent-check | 日次タスク外で追加済み |
+| 84 | 公開 | 煙突 アンテナ 屋根 点検 | 屋根の煙突・アンテナまわりの点検 | roof-wall | roof-chimney-antenna-check | 日次タスク外で追加済み |
+| 85 | 公開 | 太陽光 目視 ドローン 違い | 太陽光発電所の目視とドローン点検の違い | solar | solar-drone-vs-visual-inspection | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
