@@ -101,5 +101,10 @@
 | 83 | 公開 | 工場 ガラリ 換気口 点検 | 工場・倉庫の外壁ガラリ・換気口の点検 | factory-warehouse | factory-wall-louver-vent-check | 日次タスク外で追加済み |
 | 84 | 公開 | 煙突 アンテナ 屋根 点検 | 屋根の煙突・アンテナまわりの点検 | roof-wall | roof-chimney-antenna-check | 日次タスク外で追加済み |
 | 85 | 公開 | 太陽光 目視 ドローン 違い | 太陽光発電所の目視とドローン点検の違い | solar | solar-drone-vs-visual-inspection | 日次タスク外で追加済み |
+| 86 | 公開 | 雪止め 金具 点検 | 雪止め金具の点検 | roof-wall | roof-snow-guard-check | 日次タスク外で追加済み |
+| 87 | 公開 | 太陽光 接続箱 点検 | 太陽光発電の接続箱の点検 | solar | solar-junction-box-check | 日次タスク外で追加済み |
+| 88 | 公開 | 外壁 看板 落下 点検 | 外壁の看板・袖看板の点検 | roof-wall | exterior-wall-signboard-check | 日次タスク外で追加済み（#82 と近い） |
+| 89 | 公開 | 工事現場 安全巡視 ドローン | 工事現場の安全巡視にドローンを使う方法 | construction | construction-drone-safety-patrol | 日次タスク外で追加済み |
+| 90 | 公開 | 防水シート 屋根 点検 工場 | 工場・倉庫の防水シート屋根の点検 | factory-warehouse | factory-membrane-roof-check | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
