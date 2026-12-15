@@ -106,5 +106,10 @@
 | 88 | 公開 | 外壁 看板 落下 点検 | 外壁の看板・袖看板の点検 | roof-wall | exterior-wall-signboard-check | 日次タスク外で追加済み（#82 と近い） |
 | 89 | 公開 | 工事現場 安全巡視 ドローン | 工事現場の安全巡視にドローンを使う方法 | construction | construction-drone-safety-patrol | 日次タスク外で追加済み |
 | 90 | 公開 | 防水シート 屋根 点検 工場 | 工場・倉庫の防水シート屋根の点検 | factory-warehouse | factory-membrane-roof-check | 日次タスク外で追加済み |
+| 91 | 公開 | 屋上 手すり 墜落防止 点検 | 屋上の手すり・墜落防止の点検 | roof-wall | rooftop-handrail-fall-prevention-check | 日次タスク外で追加済み |
+| 92 | 公開 | 太陽光 架台 基礎 点検 | 太陽光発電の架台基礎の点検 | solar | solar-foundation-concrete-check | 日次タスク外で追加済み |
+| 93 | 公開 | 着工前 現場確認 ドローン | 着工前の現場確認にドローンを使う | construction | construction-drone-pre-start-site-survey | 日次タスク外で追加済み |
+| 94 | 公開 | 工場 避雷設備 点検 | 工場・倉庫の屋根の避雷設備の点検 | factory-warehouse | factory-roof-lightning-protection-check | 日次タスク外で追加済み |
+| 95 | 公開 | 縦樋 排水管 点検 | 縦樋・排水管の点検 | roof-wall | exterior-wall-downpipe-drain-check | 日次タスク外で追加済み（#79 と近い） |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
