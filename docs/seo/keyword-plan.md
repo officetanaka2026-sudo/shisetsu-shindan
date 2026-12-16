@@ -111,5 +111,10 @@
 | 93 | 公開 | 着工前 現場確認 ドローン | 着工前の現場確認にドローンを使う | construction | construction-drone-pre-start-site-survey | 日次タスク外で追加済み |
 | 94 | 公開 | 工場 避雷設備 点検 | 工場・倉庫の屋根の避雷設備の点検 | factory-warehouse | factory-roof-lightning-protection-check | 日次タスク外で追加済み |
 | 95 | 公開 | 縦樋 排水管 点検 | 縦樋・排水管の点検 | roof-wall | exterior-wall-downpipe-drain-check | 日次タスク外で追加済み（#79 と近い） |
+| 96 | 公開 | ルーフドレン 点検 | ルーフドレンの点検 | roof-wall | roof-roof-drain-check | 日次タスク外で追加済み |
+| 97 | 公開 | 瓦屋根 ずれ 割れ 点検 | 瓦屋根のずれ・割れの点検 | roof-wall | roof-tile-displacement-check | 日次タスク外で追加済み |
+| 98 | 公開 | 太陽光 水はけ 土砂流出 | 太陽光発電所の水はけ・土砂流出の確認 | solar | solar-site-drainage-erosion-check | 日次タスク外で追加済み |
+| 99 | 公開 | 竣工前 ドローン 確認 | 竣工前のドローン確認 | construction | construction-drone-completion-pre-check | 日次タスク外で追加済み（#28 と近い） |
+| 100 | 公開 | 工場 屋根 歩行路 踏み抜き | 工場の屋根の歩行路・踏み抜き注意箇所の確認 | factory-warehouse | factory-roof-walkway-check | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
