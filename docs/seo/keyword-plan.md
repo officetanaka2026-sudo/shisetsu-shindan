@@ -116,5 +116,10 @@
 | 98 | 公開 | 太陽光 水はけ 土砂流出 | 太陽光発電所の水はけ・土砂流出の確認 | solar | solar-site-drainage-erosion-check | 日次タスク外で追加済み |
 | 99 | 公開 | 竣工前 ドローン 確認 | 竣工前のドローン確認 | construction | construction-drone-completion-pre-check | 日次タスク外で追加済み（#28 と近い） |
 | 100 | 公開 | 工場 屋根 歩行路 踏み抜き | 工場の屋根の歩行路・踏み抜き注意箇所の確認 | factory-warehouse | factory-roof-walkway-check | 日次タスク外で追加済み |
+| 101 | 公開 | モルタル 外壁 ひび割れ | モルタル外壁のひび割れ点検 | roof-wall | exterior-wall-mortar-crack-check | 日次タスク外で追加済み（#25 と近い） |
+| 102 | 公開 | 屋上防水 立上り 点検 | 屋上防水の立上り部の点検 | roof-wall | rooftop-waterproof-upstand-check | 日次タスク外で追加済み |
+| 103 | 公開 | 太陽光 小動物 被害 | 太陽光発電所の小動物被害の確認 | solar | solar-small-animal-damage-check | 日次タスク外で追加済み |
+| 104 | 公開 | 足場 ドローン 確認 | 足場まわりのドローン確認 | construction | construction-drone-scaffold-check | 日次タスク外で追加済み |
+| 105 | 公開 | 工場 屋根 点検頻度 | 工場の屋根の点検頻度の考え方 | factory-warehouse | factory-roof-inspection-frequency | 日次タスク外で追加済み（#19 と近い） |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
