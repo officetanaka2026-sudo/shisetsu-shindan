@@ -126,5 +126,10 @@
 | 108 | 公開 | 台風前 太陽光 対策 | 台風の前の太陽光発電所の確認 | solar | solar-before-typhoon-check | 日次タスク外で追加済み（#45 と対） |
 | 109 | 公開 | 近隣説明 ドローン 写真 | 近隣説明に使うドローン写真 | construction | construction-drone-neighbor-explanation-photos | 日次タスク外で追加済み |
 | 110 | 公開 | 工場 屋根 結露 雨だれ | 工場の屋根の結露・雨だれの確認 | factory-warehouse | factory-roof-condensation-drip-check | 日次タスク外で追加済み |
+| 111 | 公開 | 金属サイディング 外壁 点検 | 金属サイディング外壁の点検 | roof-wall | exterior-wall-metal-siding-check | 日次タスク外で追加済み |
+| 112 | 公開 | シーリング 打ち替え 時期 | 外壁シーリングの打ち替え時期の目安 | roof-wall | exterior-wall-sealing-recaulking-timing | 日次タスク外で追加済み（#40・#46 と近い） |
+| 113 | 公開 | 太陽光 フェンス外 境界 | 太陽光発電所のフェンス外の確認 | solar | solar-boundary-fence-outside-check | 日次タスク外で追加済み（#67 と近い） |
+| 114 | 公開 | 竣工写真 見せ方 上空 | 工事の竣工写真の見せ方 | construction | construction-drone-completion-photo-presentation | 日次タスク外で追加済み（#28 と近い） |
+| 115 | 公開 | 工場 庇 ひさし 点検 | 工場の庇・ひさしの点検 | factory-warehouse | factory-canopy-eaves-check | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
