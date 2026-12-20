@@ -131,5 +131,10 @@
 | 113 | 公開 | 太陽光 フェンス外 境界 | 太陽光発電所のフェンス外の確認 | solar | solar-boundary-fence-outside-check | 日次タスク外で追加済み（#67 と近い） |
 | 114 | 公開 | 竣工写真 見せ方 上空 | 工事の竣工写真の見せ方 | construction | construction-drone-completion-photo-presentation | 日次タスク外で追加済み（#28 と近い） |
 | 115 | 公開 | 工場 庇 ひさし 点検 | 工場の庇・ひさしの点検 | factory-warehouse | factory-canopy-eaves-check | 日次タスク外で追加済み |
+| 116 | 公開 | 外壁 雨だれ 汚れ | 外壁の雨だれ汚れの点検 | roof-wall | exterior-wall-rain-streak-stain-check | 日次タスク外で追加済み |
+| 117 | 公開 | 屋根 ドーマー 雨仕舞い | 屋根のドーマー・出窓の取り合いの点検 | roof-wall | roof-dormer-flashing-check | 日次タスク外で追加済み |
+| 118 | 公開 | 太陽光発電所 影 | 周辺の建物・樹木の影の確認 | solar | solar-neighbor-shadow-check | 日次タスク外で追加済み |
+| 119 | 公開 | 建設 資材置き場 空撮 | 資材置き場の配置と通路の確認 | construction | construction-drone-material-yard-check | 日次タスク外で追加済み |
+| 120 | 公開 | 工場 屋根 ケラバ | 工場屋根の端部・ケラバの点検 | factory-warehouse | factory-roof-edge-parapet-check | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
