@@ -136,5 +136,10 @@
 | 118 | 公開 | 太陽光発電所 影 | 周辺の建物・樹木の影の確認 | solar | solar-neighbor-shadow-check | 日次タスク外で追加済み |
 | 119 | 公開 | 建設 資材置き場 空撮 | 資材置き場の配置と通路の確認 | construction | construction-drone-material-yard-check | 日次タスク外で追加済み |
 | 120 | 公開 | 工場 屋根 ケラバ | 工場屋根の端部・ケラバの点検 | factory-warehouse | factory-roof-edge-parapet-check | 日次タスク外で追加済み |
+| 121 | 公開 | 近隣 苦情 記録 上空写真 | 近隣からの苦情の記録に使う上空写真 | construction | construction-drone-neighbor-complaint-record | 日次タスク外で追加済み |
+| 122 | 公開 | 外壁 貼り替え 時期 | 外壁の貼り替えを考える時期 | roof-wall | exterior-wall-recladding-timing | 日次タスク外で追加済み |
+| 123 | 公開 | 工場 外壁パネル 目地 | 工場の外壁パネルの目地の点検 | factory-warehouse | factory-wall-panel-joint-check | 日次タスク外で追加済み |
+| 124 | 公開 | 屋上 ドレン 詰まり | 屋上の排水ドレンの詰まり確認 | roof-wall | rooftop-drain-clog-check | 日次タスク外で追加済み |
+| 125 | 公開 | 太陽光 パワコン 設置場所 | パワコンの設置場所の確認 | solar | solar-pcs-placement-check | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
