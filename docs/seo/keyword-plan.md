@@ -141,5 +141,10 @@
 | 123 | 公開 | 工場 外壁パネル 目地 | 工場の外壁パネルの目地の点検 | factory-warehouse | factory-wall-panel-joint-check | 日次タスク外で追加済み |
 | 124 | 公開 | 屋上 ドレン 詰まり | 屋上の排水ドレンの詰まり確認 | roof-wall | rooftop-drain-clog-check | 日次タスク外で追加済み |
 | 125 | 公開 | 太陽光 パワコン 設置場所 | パワコンの設置場所の確認 | solar | solar-pcs-placement-check | 日次タスク外で追加済み |
+| 126 | 公開 | 解体工事 事前調査 空撮 | 解体工事の前の上空調査 | construction | construction-drone-demolition-before-survey | 日次タスク外で追加済み |
+| 127 | 公開 | 外壁 出隅 入隅 ひび | 外壁の出隅・入隅の点検 | roof-wall | exterior-wall-corner-edge-check | 日次タスク外で追加済み |
+| 128 | 公開 | 工場 外壁 塗り替え 時期 | 工場の外壁の塗り替え時期 | factory-warehouse | factory-exterior-wall-repaint-timing | 日次タスク外で追加済み |
+| 129 | 公開 | 屋根 天窓 雨漏り 点検 | 屋根の天窓まわりの点検 | roof-wall | roof-skylight-flashing-check | 日次タスク外で追加済み |
+| 130 | 公開 | 太陽光発電所 標識 看板 | 発電所の標識・看板の確認 | solar | solar-signboard-plate-check | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
