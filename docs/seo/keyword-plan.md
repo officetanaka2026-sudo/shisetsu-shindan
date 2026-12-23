@@ -146,5 +146,10 @@
 | 128 | 公開 | 工場 外壁 塗り替え 時期 | 工場の外壁の塗り替え時期 | factory-warehouse | factory-exterior-wall-repaint-timing | 日次タスク外で追加済み |
 | 129 | 公開 | 屋根 天窓 雨漏り 点検 | 屋根の天窓まわりの点検 | roof-wall | roof-skylight-flashing-check | 日次タスク外で追加済み |
 | 130 | 公開 | 太陽光発電所 標識 看板 | 発電所の標識・看板の確認 | solar | solar-signboard-plate-check | 日次タスク外で追加済み |
+| 131 | 公開 | 養生シート 破れ 上空 | 養生シート・メッシュシートの確認 | construction | construction-drone-sheet-netting-check | 日次タスク外で追加済み |
+| 132 | 公開 | 玄関 庇 点検 | 玄関まわりの庇・ひさしの点検 | roof-wall | exterior-wall-canopy-entrance-check | 日次タスク外で追加済み |
+| 133 | 公開 | 外壁 足元 汚れ 湿気 | 外壁の足元の汚れ・湿気の確認 | roof-wall | exterior-wall-ground-level-moisture-check | 日次タスク外で追加済み |
+| 134 | 公開 | 工場 屋根 ダクト 点検 | 工場の屋根上のダクト・排気設備の点検 | factory-warehouse | factory-exhaust-duct-roof-check | 日次タスク外で追加済み |
+| 135 | 公開 | 太陽光 架台 ボルト 緩み | 架台のボルトの緩み確認 | solar | solar-mounting-bolt-loosening-check | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
