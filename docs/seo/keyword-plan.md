@@ -151,5 +151,10 @@
 | 133 | 公開 | 外壁 足元 汚れ 湿気 | 外壁の足元の汚れ・湿気の確認 | roof-wall | exterior-wall-ground-level-moisture-check | 日次タスク外で追加済み |
 | 134 | 公開 | 工場 屋根 ダクト 点検 | 工場の屋根上のダクト・排気設備の点検 | factory-warehouse | factory-exhaust-duct-roof-check | 日次タスク外で追加済み |
 | 135 | 公開 | 太陽光 架台 ボルト 緩み | 架台のボルトの緩み確認 | solar | solar-mounting-bolt-loosening-check | 日次タスク外で追加済み |
+| 136 | 公開 | 掘削 土工 進捗 ドローン | 掘削・土工の進捗の記録 | construction | construction-drone-excavation-progress-record | 日次タスク外で追加済み |
+| 137 | 公開 | 外壁 鳥の巣 フン | 外壁まわりの鳥の巣・フンの確認 | roof-wall | exterior-wall-bird-nest-droppings-check | 日次タスク外で追加済み |
+| 138 | 公開 | 工場 屋根 ハッチ 開口部 | 工場屋根のハッチ・開口部の点検 | factory-warehouse | factory-roof-hatch-opening-check | 日次タスク外で追加済み |
+| 139 | 公開 | 屋根 換気管 配管 雨仕舞い | 屋根の換気管・配管まわりの点検 | roof-wall | roof-vent-pipe-flashing-check | 日次タスク外で追加済み |
+| 140 | 公開 | 太陽光パネル 枠 サビ | パネルの枠のサビ・腐食の確認 | solar | solar-panel-frame-corrosion-check | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
