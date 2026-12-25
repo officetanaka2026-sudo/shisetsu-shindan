@@ -156,5 +156,10 @@
 | 138 | 公開 | 工場 屋根 ハッチ 開口部 | 工場屋根のハッチ・開口部の点検 | factory-warehouse | factory-roof-hatch-opening-check | 日次タスク外で追加済み |
 | 139 | 公開 | 屋根 換気管 配管 雨仕舞い | 屋根の換気管・配管まわりの点検 | roof-wall | roof-vent-pipe-flashing-check | 日次タスク外で追加済み |
 | 140 | 公開 | 太陽光パネル 枠 サビ | パネルの枠のサビ・腐食の確認 | solar | solar-panel-frame-corrosion-check | 日次タスク外で追加済み |
+| 141 | 公開 | 屋根工事 事前調査 ドローン | 屋根工事の前の調査 | construction | construction-drone-roof-work-pre-survey | 日次タスク外で追加済み |
+| 142 | 公開 | 木質系外壁 点検 | 木質系外壁の点検 | roof-wall | exterior-wall-wood-siding-check | 日次タスク外で追加済み |
+| 143 | 公開 | 工場 外壁 窓 開口部 | 工場外壁の窓・開口部まわりの点検 | factory-warehouse | factory-wall-window-opening-check | 日次タスク外で追加済み |
+| 144 | 公開 | 金属屋根 サビ 点検 | 金属屋根のサビの点検 | roof-wall | roof-metal-rust-check | 日次タスク外で追加済み |
+| 145 | 公開 | 太陽光パネル 並び ずれ | パネルの並びのずれの確認 | solar | solar-panel-array-misalignment-check | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
