@@ -161,5 +161,10 @@
 | 143 | 公開 | 工場 外壁 窓 開口部 | 工場外壁の窓・開口部まわりの点検 | factory-warehouse | factory-wall-window-opening-check | 日次タスク外で追加済み |
 | 144 | 公開 | 金属屋根 サビ 点検 | 金属屋根のサビの点検 | roof-wall | roof-metal-rust-check | 日次タスク外で追加済み |
 | 145 | 公開 | 太陽光パネル 並び ずれ | パネルの並びのずれの確認 | solar | solar-panel-array-misalignment-check | 日次タスク外で追加済み |
+| 146 | 公開 | 工事現場 搬入路 ドローン | 工事現場の搬入路の確認 | construction | construction-drone-access-road-check | 日次タスク外で追加済み |
+| 147 | 公開 | 外壁 換気フード 雨水 | 外壁の換気フードまわりの点検 | roof-wall | exterior-wall-vent-hood-check | 日次タスク外で追加済み |
+| 148 | 公開 | 工場 屋根 採光 点検 | 工場屋根の採光部の点検 | factory-warehouse | factory-roof-skylight-panel-check | 日次タスク外で追加済み |
+| 149 | 公開 | 破風板 鼻隠し 点検 | 破風板・鼻隠しの点検 | roof-wall | roof-fascia-bargeboard-check | 日次タスク外で追加済み |
+| 150 | 公開 | 太陽光発電所 雑草 影 | 発電所の雑草と影の確認 | solar | solar-weed-shading-check | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
