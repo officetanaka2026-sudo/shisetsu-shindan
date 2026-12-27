@@ -166,5 +166,10 @@
 | 148 | 公開 | 工場 屋根 採光 点検 | 工場屋根の採光部の点検 | factory-warehouse | factory-roof-skylight-panel-check | 日次タスク外で追加済み |
 | 149 | 公開 | 破風板 鼻隠し 点検 | 破風板・鼻隠しの点検 | roof-wall | roof-fascia-bargeboard-check | 日次タスク外で追加済み |
 | 150 | 公開 | 太陽光発電所 雑草 影 | 発電所の雑草と影の確認 | solar | solar-weed-shading-check | 日次タスク外で追加済み |
+| 151 | 公開 | 工事現場 全景 ドローン | 工事現場の全景の記録 | construction | construction-drone-aerial-panorama-record | 日次タスク外で追加済み |
+| 152 | 公開 | ブロック塀 ひび 傾き | 敷地の塀・ブロック塀の確認 | roof-wall | exterior-wall-block-fence-check | 日次タスク外で追加済み |
+| 153 | 公開 | 工場 シャッター 雨仕舞い | 工場外壁のシャッターまわりの点検 | factory-warehouse | factory-wall-shutter-surround-check | 日次タスク外で追加済み |
+| 154 | 公開 | 屋根 コケ 藻 | 屋根のコケ・藻の確認 | roof-wall | roof-moss-algae-check | 日次タスク外で追加済み |
+| 155 | 公開 | 太陽光パネル 水ジミ 汚れ | パネルの端の水ジミ・汚れの確認 | solar | solar-panel-edge-water-stain-check | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
