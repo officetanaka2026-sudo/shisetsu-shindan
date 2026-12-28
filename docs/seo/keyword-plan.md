@@ -171,5 +171,10 @@
 | 153 | 公開 | 工場 シャッター 雨仕舞い | 工場外壁のシャッターまわりの点検 | factory-warehouse | factory-wall-shutter-surround-check | 日次タスク外で追加済み |
 | 154 | 公開 | 屋根 コケ 藻 | 屋根のコケ・藻の確認 | roof-wall | roof-moss-algae-check | 日次タスク外で追加済み |
 | 155 | 公開 | 太陽光パネル 水ジミ 汚れ | パネルの端の水ジミ・汚れの確認 | solar | solar-panel-edge-water-stain-check | 日次タスク外で追加済み |
+| 156 | 公開 | 工事現場 敷地境界 ドローン | 工事現場の敷地境界の記録 | construction | construction-drone-site-boundary-record | 日次タスク外で追加済み |
+| 157 | 公開 | 外壁 窓下 水切り 汚れ | 外壁の窓下・水切りの確認 | roof-wall | exterior-wall-sill-drip-check | 日次タスク外で追加済み |
+| 158 | 公開 | 工場 屋根 水たまり | 工場屋根の水たまりの確認 | factory-warehouse | factory-roof-rainwater-pooling-check | 日次タスク外で追加済み |
+| 159 | 公開 | 太陽熱温水器 屋根 点検 | 屋根の太陽熱温水器の確認 | roof-wall | roof-solar-water-heater-check | 日次タスク外で追加済み |
+| 160 | 公開 | 太陽光発電所 進入路 ゲート | 発電所の進入路・ゲートの確認 | solar | solar-access-road-gate-check | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
