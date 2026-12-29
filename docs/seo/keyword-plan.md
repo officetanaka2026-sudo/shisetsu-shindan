@@ -176,5 +176,10 @@
 | 158 | 公開 | 工場 屋根 水たまり | 工場屋根の水たまりの確認 | factory-warehouse | factory-roof-rainwater-pooling-check | 日次タスク外で追加済み |
 | 159 | 公開 | 太陽熱温水器 屋根 点検 | 屋根の太陽熱温水器の確認 | roof-wall | roof-solar-water-heater-check | 日次タスク外で追加済み |
 | 160 | 公開 | 太陽光発電所 進入路 ゲート | 発電所の進入路・ゲートの確認 | solar | solar-access-road-gate-check | 日次タスク外で追加済み |
+| 161 | 公開 | 工事現場 整理整頓 ドローン | 工事現場の整理整頓の記録 | construction | construction-drone-site-cleanliness-record | 日次タスク外で追加済み |
+| 162 | 公開 | 外壁 照明器具 すき間 | 外壁の照明器具まわりの確認 | roof-wall | exterior-wall-lighting-fixture-check | 日次タスク外で追加済み |
+| 163 | 公開 | 工場 屋根 粉じん | 工場屋根の粉じん・ほこりのたまりの確認 | factory-warehouse | factory-roof-dust-accumulation-check | 日次タスク外で追加済み |
+| 164 | 公開 | 屋根 シングル めくれ | 屋根のシングル材のめくれ・剥がれの確認 | roof-wall | roof-asphalt-shingle-curl-check | 日次タスク外で追加済み |
+| 165 | 公開 | 太陽光パネル ひょう害 | パネルのひょう害の確認 | solar | solar-hail-damage-check | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
