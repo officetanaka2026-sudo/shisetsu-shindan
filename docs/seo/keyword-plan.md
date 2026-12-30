@@ -181,5 +181,10 @@
 | 163 | 公開 | 工場 屋根 粉じん | 工場屋根の粉じん・ほこりのたまりの確認 | factory-warehouse | factory-roof-dust-accumulation-check | 日次タスク外で追加済み |
 | 164 | 公開 | 屋根 シングル めくれ | 屋根のシングル材のめくれ・剥がれの確認 | roof-wall | roof-asphalt-shingle-curl-check | 日次タスク外で追加済み |
 | 165 | 公開 | 太陽光パネル ひょう害 | パネルのひょう害の確認 | solar | solar-hail-damage-check | 日次タスク外で追加済み |
+| 166 | 公開 | 工事現場 土砂 山積み ドローン | 土砂・資材の山積みの記録 | construction | construction-drone-stockpile-record | 日次タスク外で追加済み |
+| 167 | 公開 | バルコニー 下面 軒裏 しみ | バルコニーの下面・軒裏の確認 | roof-wall | exterior-wall-balcony-underside-check | 日次タスク外で追加済み |
+| 168 | 公開 | 工場 屋根 棟 板金 | 工場屋根の棟まわりの確認 | factory-warehouse | factory-roof-ridge-check | 日次タスク外で追加済み |
+| 169 | 公開 | 切妻屋根 ケラバ | 切妻屋根のケラバの確認 | roof-wall | roof-gable-verge-check | 日次タスク外で追加済み |
+| 170 | 公開 | 太陽光パネル 列 間隔 風 | パネルの列の間隔と風の影響の確認 | solar | solar-panel-row-gap-wind-check | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
