@@ -186,5 +186,10 @@
 | 168 | 公開 | 工場 屋根 棟 板金 | 工場屋根の棟まわりの確認 | factory-warehouse | factory-roof-ridge-check | 日次タスク外で追加済み |
 | 169 | 公開 | 切妻屋根 ケラバ | 切妻屋根のケラバの確認 | roof-wall | roof-gable-verge-check | 日次タスク外で追加済み |
 | 170 | 公開 | 太陽光パネル 列 間隔 風 | パネルの列の間隔と風の影響の確認 | solar | solar-panel-row-gap-wind-check | 日次タスク外で追加済み |
+| 171 | 公開 | 工事現場 仮囲い ドローン | 仮囲い・出入口まわりの記録 | construction | construction-drone-temporary-fence-record | 日次タスク外で追加済み |
+| 172 | 公開 | 窓まわり シーリング ひび割れ | 窓まわりのシーリングの確認 | roof-wall | exterior-wall-window-sealant-check | 日次タスク外で追加済み |
+| 173 | 公開 | 工場 屋根 手すり 安全設備 | 工場屋根の手すり・安全設備の確認 | factory-warehouse | factory-roof-handrail-check | 日次タスク外で追加済み |
+| 174 | 公開 | 屋根 アンテナ 固定 傾き | 屋根上のアンテナ・機器の固定の確認 | roof-wall | roof-antenna-mount-check | 日次タスク外で追加済み |
+| 175 | 公開 | 太陽光 ケーブル 配線 垂れ下がり | ケーブル・配線ルートの確認 | solar | solar-cable-tray-check | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
