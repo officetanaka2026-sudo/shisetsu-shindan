@@ -191,5 +191,10 @@
 | 173 | 公開 | 工場 屋根 手すり 安全設備 | 工場屋根の手すり・安全設備の確認 | factory-warehouse | factory-roof-handrail-check | 日次タスク外で追加済み |
 | 174 | 公開 | 屋根 アンテナ 固定 傾き | 屋根上のアンテナ・機器の固定の確認 | roof-wall | roof-antenna-mount-check | 日次タスク外で追加済み |
 | 175 | 公開 | 太陽光 ケーブル 配線 垂れ下がり | ケーブル・配線ルートの確認 | solar | solar-cable-tray-check | 日次タスク外で追加済み |
+| 176 | 公開 | 工事現場 法面 斜面 ドローン | 法面・斜面の記録 | construction | construction-drone-slope-record | 日次タスク外で追加済み |
+| 177 | 公開 | 外壁 水切り 庇 サビ | 外壁の水切り・庇まわりの確認 | roof-wall | exterior-wall-flashing-check | 日次タスク外で追加済み |
+| 178 | 公開 | 外壁 配管 ボックス 取り付け | 外壁の設備まわりの確認 | roof-wall | exterior-wall-meter-box-check | 日次タスク外で追加済み |
+| 179 | 公開 | 工場 屋外タンク 外観 | 屋外タンク・設備まわりの外観確認 | factory-warehouse | factory-outdoor-tank-check | 日次タスク外で追加済み |
+| 180 | 公開 | 太陽光 パワコン 設備まわり | パワコン・設備まわりの外観確認 | solar | solar-equipment-area-check | 日次タスク外で追加済み |
 
 新しいキーワードを思いついたら、表の末尾に追加してください。Search Console で実際に表示されている検索語が分かったら、それを優先して並べ替えます。
